@@ -1,0 +1,5 @@
+This is a story of a normal person, Okasu. There is nothing related to super intelligence, or magical powers or any kind of fantasy. But a simple plain story of Okasu. Okasu was a software engineer. He was in his late 20s. This book represents his life when he was a kid, to dreaming about his adulthood, and then finally living it. He had dreamt a lot, he had imagined a lot about the things that he wanted when he grow up. But life had some other plans in store for him. How everything turns out, is what this book covers. This is a book about solitude and your steadfast friend. How that one person helps you live, and make decisions, and how it feels to make him your friend in the first place. This book will help you if you think you are alone and need somebody, because all you need is that steadfast friend.
+
+This book contains made-up place names and character names. You don't need real-world places when you are in a book. Because I believe the book world is all you need.
+
+So sit tight, and enjoy the "Tale of Okasu" by Vivek Parihar
